@@ -1,0 +1,23 @@
+{
+  "name": "quote-generator",
+  "version": "1.0.0",
+  "description": "Quote Generator with History and themes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "quote",
+    "generator",
+    "history",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
